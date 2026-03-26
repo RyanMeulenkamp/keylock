@@ -1,0 +1,19 @@
+[package]
+name = "keylock"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[dependencies]
+
+[build-dependencies]
+cc = "1.2"
+
+[profile.release]
+opt-level = "s"
+lto = true
+panic = "abort"
+
+[profile.dev]
+panic = "abort"
+opt-level = "s"

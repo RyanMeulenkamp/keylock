@@ -1,0 +1,8 @@
+[build]
+target = "avr-none"
+
+[target.'cfg(target_arch = "avr")']
+rustflags = ["-C", "target-cpu=attiny85", "-C", "link-arg=-mmcu=attiny85", "-C", "link-arg=-Wl,--undefined=rust_main"]
+
+[unstable]
+build-std = ["core"]
